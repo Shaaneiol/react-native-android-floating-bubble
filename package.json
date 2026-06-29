@@ -1,0 +1,36 @@
+{
+  "name": "react-native-android-floating-bubble",
+  "version": "1.0.0",
+  "description": "Android-only floating bubble (Messenger-style) for React Native with Expo and New Architecture support",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "keywords": [
+    "react-native",
+    "android",
+    "floating-bubble",
+    "chat-heads",
+    "expo",
+    "foreground-service"
+  ],
+  "author": "Enatega",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enatega/react-native-android-floating-bubble"
+  },
+  
+  
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.71.0"
+  },
+  "files": [
+    "android",
+    "src",
+    "react-native.config.js",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

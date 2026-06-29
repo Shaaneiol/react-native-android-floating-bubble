@@ -1,0 +1,26 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <application>
+
+        <service
+            android:name="com.floatingbubble.FloatingBubbleService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+
+        <!-- IMPORTANT: Make sure this receiver is properly configured -->
+        <receiver
+            android:name="com.floatingbubble.BubblePushReceiver"
+            android:exported="false"
+            android:enabled="true">
+            <intent-filter>
+                <action android:name="APP_INTERNAL_FCM" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+</manifest>
